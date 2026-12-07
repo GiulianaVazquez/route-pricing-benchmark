@@ -165,7 +165,7 @@ Final layout: KPI row with the cutoff slider, Q1 and Q2 charts, the benchmark sc
 Published to Tableau Public as Route Pricing Benchmark: https://public.tableau.com/app/profile/giuliana.vazquez/viz/RoutePricingBenchmark/RoutePricingBenchmark
 
 ## Step 14: Write-up (README) and GitHub
-Wrote the README with the scenario, four questions, key findings, data, method, checks, repo guide, and limits. Every number in it comes from this log or a verified chart. Uploaded the SQL files, Excel workbook, and this log to GitHub (sql/, excel/, docs/).
+Wrote the README with the scenario, four questions, key findings, data, method, checks, repo guide, and limits. Every number in it comes from this log or a verified chart. Uploaded the SQL files, Excel workbook, this log, and the packaged Tableau workbook (.twbx) to GitHub (sql/, excel/, docs/, tableau/). The .twbx bundles the data, so the sheets, calculated fields, and Cutoff parameter can be opened directly.
 
 ## LIMITS  
 - Fares are quarterly averages per market, not ticket-level prices. I can say where fares are high, not how any airline sets them.  
