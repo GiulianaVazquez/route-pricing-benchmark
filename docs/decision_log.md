@@ -160,7 +160,9 @@ Chicago vs national: median gap +5.1% for 57 Chicago routes vs −1.0% for 797 o
 
 KPIs: routes scored (854 of 1,160), share priced above benchmark (15.1% at the 15% cutoff, moves with the slider), and Chicago median gap (+5.1%). Dropped the national median gap KPI, since it’s −0.5%, near zero by design.
 
-Published to Tableau Public as Route Pricing Benchmark.
+Final layout: KPI row with the cutoff slider, Q1 and Q2 charts, the benchmark scatter with its filter and legends, then the two Chicago charts. Worksheets hidden so viewers land on the dashboard.
+
+Published to Tableau Public as Route Pricing Benchmark: https://public.tableau.com/app/profile/giuliana.vazquez/viz/RoutePricingBenchmark/RoutePricingBenchmark
 
 ## Step 14: Write-up (README) and GitHub
 Wrote the README with the scenario, four questions, key findings, data, method, checks, repo guide, and limits. Every number in it comes from this log or a verified chart. Uploaded the SQL files, Excel workbook, and this log to GitHub (sql/, excel/, docs/).
