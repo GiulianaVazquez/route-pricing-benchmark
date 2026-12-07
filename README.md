@@ -44,6 +44,7 @@ Excel pivots and Tableau charts match the SQL results.
 Folder	What's in it
 sql/	BigQuery queries, numbered in run order
 excel/	Workbook with pivots, Route Lookup (XLOOKUP), Reconciliation, and Notes
+tableau/	Tableau workbook (.twbx) with the dashboard, calculated fields, and Cutoff parameter
 docs/decision_log.md	Every step and decision, with the checks behind it
 
 ## Limits
