@@ -3,7 +3,7 @@ Where do U.S. domestic airfares sit compared to what a route “should” cost? 
 
 **Tools:** BigQuery SQL, Excel, Tableau
 
-**Dashboard:** Tableau Public LINK
+**Dashboard:** [Tableau Public](https://public.tableau.com/app/profile/giuliana.vazquez/viz/RoutePricingBenchmark/RoutePricingBenchmark)
 
 ## Questions
 Which routes have the highest fare per mile, by distance band?
